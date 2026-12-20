@@ -84,38 +84,3 @@ Sonnet без инструментов: 1 из 150 верно, 1%. Потрач�
 
 **Провал 2.** Трейс: `traces/поиск и чтение/claude-haiku-4.5/fresh-133.json`. 
 Что сломалось: нашёл, но модель не прочла: web_search три раза вернул статью 2026 ATP Tour с ответом, но агент ни разу не открыл её тело через page_find.
-
-## 6. Запуск
-
-```bash
-git clone <ссылка на этот репозиторий>
-cd <папка>
-python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-cp .env.example .env             # впишите свой OPENROUTER_API_KEY
-```
-
-Проверка набора:
-
-```bash
-python check_fresh.py data/fresh.jsonl            # формат, без модели
-python check_fresh.py data/fresh.jsonl --sonnet   # критерий свежести (нужен ключ)
-```
-
-Агент и замер: откройте `ai-agent-01.ipynb` в Jupyter или Colab и выполните ячейки по порядку. Для пробного прогона возьмите `tasks[:5]`: полный замер на 150 вопросах стоит ощутимо дороже.
-
-## 7. Структура репозитория
-
-```
-├── README.md
-├── ai-agent-01.ipynb        # агент, инструменты с тестами, замер
-├── fetch_fresh.py           # сбор вопросов
-├── check_fresh.py           # проверка набора и критерий свежести
-├── freshness_check.txt      # вывод проверки свежести
-├── data/fresh.jsonl         # набор вопросов
-├── traces/                  # трейсы итогового прогона
-├── img/money_quality.png    # картинка цена-качество
-├── requirements.txt
-└── .env.example
-```

@@ -1,0 +1,5 @@
+записей: 150, проблем: 0
+
+Sonnet без инструментов: 1 из 150 верно, 1%. Потрачено $48.090
+критерий свежести пройден
+  fresh-20: In the 2026 FIFA World Cup, what format was used for the knockout stage starting June 28? -> The 2026 FIFA World Cup uses a Round of 

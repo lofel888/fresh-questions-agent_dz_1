@@ -1,0 +1,6 @@
+requests
+pandas
+matplotlib
+pydantic>=2
+python-dotenv
+jupyter
